@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Summary</title>
+</head>
+<body>
+    <h1>Student Registration Summary</h1>
+
+    <p>Student Name: {{ student_name }}</p>
+    <p>Student ID: {{ student_id }}</p>
+    <p>Major: {{ major }}</p>
+    <p>Class Standing: {{ class_standing }}</p>
+    <p>Programming Languages: {{ languages|join:", " }}</p>
+    <p>Expected Graduation: {{ graduation_year }}</p>
+    <p>Comments: {{ comments }}</p>
+</body>
+</html>
